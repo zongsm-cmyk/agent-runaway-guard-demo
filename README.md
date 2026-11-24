@@ -31,6 +31,15 @@ This public demo is intentionally free and runnable in Python. It reproduces a r
 
 If that is the failure mode you need to control, the optional [Agent Runaway Guard Kit ($24)](https://mhamedasskoure.gumroad.com/l/agent-runaway-guard-kit?utm_source=github&utm_medium=free_demo&utm_campaign=agent_guard_first_sale_20261108) adds the documented local loop, retry-storm and budget-boundary checks plus regression resources. The demo does not establish any production cost savings or guarantee it can prevent every kind of runaway execution.
 
+## Related LLM provider reliability: a different failure boundary
+
+The free demo above addresses **agent tool-call loops and execution budgets**. It does *not* implement LLM API-provider fallback. For a different failure mode—repeated provider timeouts, failed model requests, and recovery probing—see Askoure Tools' optional standalone Python toolkit:
+
+- [LLM Reliability Rescue Kit — $7 with EARLY30DEV (regular $10)](https://mhamedasskoure.gumroad.com/l/lujvp/EARLY30DEV?utm_source=github&utm_medium=organic&utm_campaign=agent_guard_related_20261124). Includes circuit-breaker, provider-fallback and SQLite dead-letter queue examples, tests and documentation.
+- [Agency Tech Master Bundle — $15.33 with EARLY30DEV (regular $21.90)](https://mhamedasskoure.gumroad.com/l/ktkuv/EARLY30DEV?utm_source=github&utm_medium=organic&utm_campaign=agent_guard_related_20261124). Adds the separate CleanQuote Estimation System and an operations manual.
+
+These are separate one-time digital products, not included in this public repository or in the Agent Runaway Guard commercial kit. Coupon is specific to eligible products; check the final total and any applicable taxes at checkout. Run example code in staging and adapt it to your own providers before production use.
+
 ## Run it
 
 ```bash
