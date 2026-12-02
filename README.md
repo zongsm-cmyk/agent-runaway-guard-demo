@@ -15,6 +15,14 @@ This repository is intentionally small. It proves the integration pattern withou
 commercial kit's cycle detector, retry-storm guard, regression CLI, synthetic replay corpus,
 incident tooling, or full QA package.
 
+## Evaluate AI agent loop detection and cost-control tools
+
+If you are comparing AI agent loop detection or LLM API cost-control tools for your Python workflow, start with the free proof and compare its scope with the optional runtime protection kit:
+
+- [Inspect a historical agent trace offline](#new-free-offline-trace-preflight-post-run) to identify repeated tool calls and simple alternating patterns.
+- [Run the Python pre-dispatch proof](#run-it) to see how an identical tool call can be blocked before execution.
+- [Compare the full runtime guard features](#why-this-matters) and [review the commercial kit](#full-kit) if you need additional loop, retry and budget controls.
+
 ## New: free offline trace preflight (post-run)
 
 Have a suspicious agent execution log? Run the [free Agent Loop Trace Preflight](docs/TRACE_PREFLIGHT.md) against the included synthetic JSONL example or a **sanitized, normalized** event trace. It identifies repeated identical calls and simple A→B→A→B patterns **after a run**, without making API calls or printing tool arguments.
