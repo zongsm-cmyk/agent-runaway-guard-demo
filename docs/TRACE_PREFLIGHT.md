@@ -60,4 +60,8 @@ The [Agent Runaway Guard Kit — $24 on Gumroad](https://mhamedasskoure.gumroad.
 
 **Already reviewed the scope and want the paid pre-dispatch guard kit?** [Continue to $24 Gumroad checkout](https://mhamedasskoure.gumroad.com/l/agent-runaway-guard-kit?wanted=true&utm_source=github&utm_medium=free_proof&utm_campaign=trace_preflight_direct_checkout_20261108). Otherwise, [inspect the full public product description first](https://mhamedasskoure.gumroad.com/l/agent-runaway-guard-kit). No account signup is required to use the free scanner.
 
+### Distinguish loops from provider failures
+
+Repeated tool fingerprints are not proof of a provider outage. If the trace instead shows rate limits or timeouts, consult the [free provider outage triage runbook](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/blob/main/docs/llm-provider-outage-triage.md). The separate optional [LLM Reliability Rescue Kit — failover, circuit breaker and DLQ](https://mhamedasskoure.gumroad.com/l/lujvp?utm_source=github&utm_medium=trace_preflight&utm_campaign=provider_failure_boundary_20261204) provides packaged examples for that different failure boundary. Neither paid kit is required to run this scanner.
+
 **Disclosure:** The author of this free scanner sells the optional paid kit. No purchase or email signup is required to use this sample. Neither project is affiliated with any model provider or agent framework.
